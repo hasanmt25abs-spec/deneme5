@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <title>أنظمة هبوش ألفا | Habbuşalpha Systems</title>
+    <style>
+        :root {
+            --sedef-beyazi: #F8F9FA;
+            --acik-mavi: #87CEEB;
+            --derin-mavi: #1E3A8A;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--sedef-beyazi);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Giriş Animasyonları */
+        @keyframes splitFromRight {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes splitFromLeft {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes fadeInScale {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .animate-right { animation: splitFromRight 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .animate-left { animation: splitFromLeft 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .animate-content { animation: fadeInScale 1.2s ease-out 1s forwards; opacity: 0; }
+
+        .step-card {
+            background: white;
+            border-bottom: 4px solid var(--acik-mavi);
+            transition: all 0.3s ease;
+        }
+        .step-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="h-screen flex flex-col justify-center items-center relative bg-gradient-to-b from-blue-50 to-white overflow-hidden">
+        
+        <div class="flex flex-col md:flex-row items-center gap-4 mb-6">
+            <h1 class="animate-right text-5xl md:text-8xl font-extrabold text-blue-900">أنظمة هبوش ألفا</h1>
+            <h1 class="animate-left text-4xl md:text-7xl font-light text-blue-400 italic">وشركاؤه</h1>
+        </div>
+
+        <div class="animate-content text-center max-w-2xl px-4">
+            <p class="text-xl text-gray-600 mb-8">
+                نحن نقدم حلولاً متكاملة لتأسيس المتاجر الإلكترونية وتطوير الويب باحترافية لا مثيل لها.
+                <br><span class="font-bold text-blue-600 italic">Habbuşalpha Systems & Partners</span>
+            </p>
+            <a href="#steps" class="bg-blue-500 text-white px-12 py-4 rounded-full font-bold hover:bg-blue-600 transition shadow-lg">
+                اكتشف عملية العمل لدينا
+            </a>
+        </div>
+    </header>
+
+    <main id="steps" class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-3xl md:text-5xl text-center font-bold mb-16 text-blue-900">خارطة الطريق للنجاح الرقمي</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">01</div>
+                <h3 class="text-2xl font-bold mb-4">تحديد المجال (Niche)</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    نقوم بدراسة السوق بدقة لاختيار أفضل مجال عمل (Emlak, Drop-servicing, vb.). نحدد الجمهور المستهدف ونحلل المنافسين لضمان تفوقك.
+                </p>
+            </div>
+
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">02</div>
+                <h3 class="text-2xl font-bold mb-4">إعداد متجر شوبيفاي</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    بناء متجر احترافي على منصة Shopify بتصميم "Premium" يعكس هوية علامتك التجارية. نركز على سرعة التصفح وتجربة المستخدم المميزة.
+                </p>
+            </div>
+
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">03</div>
+                <h3 class="text-2xl font-bold mb-4">ربط الموردين (Suppliers)</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    اختيار أفضل الموردين لضمان جودة المنتجات وسرعة الشحن. نقوم بربط المتجر تلقائياً بأنظمة التوريد العالمية لتسهيل عملية الإدارة.
+                </p>
+            </div>
+
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">04</div>
+                <h3 class="text-2xl font-bold mb-4">بوابة الدفع (Stripe/Uption)</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    تفعيل حسابات Stripe وربطها بأنظمة مثل Uption أو Shopier لاستقبال المدفوعات من جميع أنحاء العالم بكل أمان وسلاسة.
+                </p>
+            </div>
+
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">05</div>
+                <h3 class="text-2xl font-bold mb-4">تطوير الويب المخصص</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    برمجة صفحات هبوط (Landing Pages) خاصة وربطها بنطاق عملك لزيادة ثقة العملاء ورفع نسبة المبيعات بشكل ملحوظ.
+                </p>
+            </div>
+
+            <div class="step-card p-8 rounded-2xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-full font-bold text-xl mb-6">06</div>
+                <h3 class="text-2xl font-bold mb-4">الإطلاق والدعم الفني</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    بعد التجارب النهائية، نطلق المشروع للعالم. نوفر دعماً فنياً مستمراً لضمان عمل أنظمتك بكفاءة 100% على مدار الساعة.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-blue-900 text-white py-12 px-6 text-center">
+        <p class="text-lg opacity-80 italic mb-4">نحن لا نبني مواقع فقط، بل نبني مستقبلك الرقمي.</p>
+        <div class="font-bold text-xl uppercase tracking-widest">Habbuşalpha Systems © 2026</div>
+    </footer>
+
+</body>
+</html>
